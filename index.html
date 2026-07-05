@@ -885,6 +885,46 @@
           </div>
         </div>
 
+        <!-- CI/CD PIPELINE FAILURE ANALYZER -->
+        <div class="project-card">
+          <div class="project-preview project-preview--cicd">
+            <svg viewBox="0 0 400 160" xmlns="http://www.w3.org/2000/svg" width="100%">
+              <rect width="400" height="160" fill="#0d0d18"/>
+              <!-- pipeline: logs -> llm -> schema -> fix agent -->
+              <rect x="12" y="60" width="78" height="36" rx="4" fill="#1a1a2e" stroke="#ef4444" stroke-width="1"/>
+              <text x="51" y="76" font-size="8" fill="#f87171" font-family="monospace" text-anchor="middle">Pipeline</text>
+              <text x="51" y="88" font-size="8" fill="#f87171" font-family="monospace" text-anchor="middle">Failure Logs</text>
+              <rect x="112" y="60" width="90" height="36" rx="4" fill="#1a1a2e" stroke="#7c6aff" stroke-width="1.5"/>
+              <text x="157" y="76" font-size="8" fill="#a78bfa" font-family="monospace" text-anchor="middle">LangChain +</text>
+              <text x="157" y="88" font-size="8" fill="#a78bfa" font-family="monospace" text-anchor="middle">GPT-4o-mini</text>
+              <rect x="224" y="60" width="82" height="36" rx="4" fill="#1a1a2e" stroke="#00e5b0" stroke-width="1"/>
+              <text x="265" y="76" font-size="8" fill="#00e5b0" font-family="monospace" text-anchor="middle">Pydantic</text>
+              <text x="265" y="88" font-size="8" fill="#00e5b0" font-family="monospace" text-anchor="middle">Typed Schema</text>
+              <rect x="328" y="60" width="60" height="36" rx="4" fill="#1a1a2e" stroke="#22c55e" stroke-width="1"/>
+              <text x="358" y="76" font-size="8" fill="#4ade80" font-family="monospace" text-anchor="middle">Fix Agent</text>
+              <text x="358" y="88" font-size="7" fill="#4ade80" font-family="monospace" text-anchor="middle">executable</text>
+              <!-- arrows -->
+              <line x1="90" y1="78" x2="112" y2="78" stroke="#7c6aff" stroke-width="1" marker-end="url(#arrcicd)"/>
+              <line x1="202" y1="78" x2="224" y2="78" stroke="#7c6aff" stroke-width="1" marker-end="url(#arrcicd)"/>
+              <line x1="306" y1="78" x2="328" y2="78" stroke="#22c55e" stroke-width="1" marker-end="url(#arrcicd2)"/>
+              <defs>
+                <marker id="arrcicd" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7c6aff"/></marker>
+                <marker id="arrcicd2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#22c55e"/></marker>
+              </defs>
+              <text x="200" y="24" font-size="10" fill="#64748b" font-family="monospace" text-anchor="middle">Automated Root-Cause Analysis Pipeline</text>
+              <text x="200" y="140" font-size="9" fill="#475569" font-family="monospace" text-anchor="middle">Schema-injected prompts · OutputFixingParser · self-correcting</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-type">AI · DevOps Tooling</div>
+            <div class="project-name">CI/CD Pipeline Failure Analyzer</div>
+            <div class="project-desc">AI-assisted log analysis system for automated root-cause analysis of CI/CD pipeline failures, extracting structured diagnostics from raw logs and metadata. Built with LangChain and GPT-4o-mini, using Pydantic to enforce typed output — including agent-executability flags for a downstream automated fixing agent — with an OutputFixingParser for resilient, self-correcting parsing.</div>
+            <div class="project-tags">
+              <span class="tag">LangChain</span><span class="tag">GPT-4o-mini</span><span class="tag">Pydantic</span><span class="tag">OutputFixingParser</span><span class="tag">Prompt Engineering</span>
+            </div>
+          </div>
+        </div>
+
         <!-- QA ORCHESTRATION -->
         <div class="project-card">
           <div class="project-preview project-preview--orchestration">
@@ -1125,6 +1165,7 @@
             <span class="skill-pill">LangChain</span>
             <span class="skill-pill">MCP</span>
             <span class="skill-pill">RAG</span>
+            <span class="skill-pill">Pydantic</span>
             <span class="skill-pill">Prompt Engineering</span>
             <span class="skill-pill">Claude Code</span>
           </div>
