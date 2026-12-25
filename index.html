@@ -6,184 +6,169 @@
 <title>Abdul Rehman | AI agents and automation</title>
 <meta name="description" content="Abdul Rehman builds AI agents, CI/CD pipelines and cloud automation. Open to freelance projects.">
 <meta property="og:title" content="Abdul Rehman | AI agents and automation">
-<meta property="og:description" content="I build AI agents and the infrastructure they run on. Open to freelance projects.">
+<meta property="og:description" content="AI agents that do the repetitive work, and the pipelines that keep them reliable. Open to freelance projects.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bawanyabdulrehman.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3fd1'/%3E%3Cpath d='M9 23 16 8l7 15M12 18h8' stroke='%23ffd23f' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23063a31'/%3E%3Cpath d='M9 23 16 8l7 15M12 18h8' stroke='%23d9f59b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#fff,#0e1533);--ink:light-dark(#11173a,#eef1ff);--soft:light-dark(#4a5178,#b4bce0);
---field:light-dark(#1b3fd1,#1a36ab);--pale:light-dark(#e8edff,#17204a);--rule:light-dark(#cbd4f7,#33407c);
---link:light-dark(#1b3fd1,#a9bbff);--sun:#ffd23f;--night:#11173a}
+:root{color-scheme:light;--deep:#063a31;--deeper:#042a24;--ink:#0b2621;--soft:#4c645d;--lime:#d9f59b;--coral:#ff7a5c;--mist:#eef4ea;--rule:#d3dfd2;--on:#c4dcd2}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.04;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-h3{font-size:21px;line-height:1.25;font-weight:800}
-.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
-.pale{background:var(--pale)}.blue{background:var(--field);color:#fff}
-.soft{color:var(--soft)}
-/* nav */
-header{position:sticky;top:0;z-index:5;background:var(--field);color:#fff;padding:0 max(5vw,18px)}
-header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-header a{color:#fff;text-decoration:none}header b{font-size:19px;font-weight:800}
-nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px)}nav a:not(.btn):hover{text-decoration:underline}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--sun);color:var(--night)}
-.btn:hover{background:#ffe07a}.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}.btn.line:hover{box-shadow:inset 0 0 0 2px #fff}
-header .btn{min-height:44px;color:var(--night)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-underline-offset:4px}
+h1,h2,h3,.fig{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,78px);line-height:1;font-weight:600}
+h2{font-size:clamp(32px,4.2vw,54px);line-height:1.05;font-weight:600}
+h3{font-size:clamp(23px,2.2vw,29px);line-height:1.15;font-weight:600}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}.in{max-width:1220px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--lime);color:var(--ink);transition:background .2s}
+.btn:hover{background:#fff}
 /* hero */
-.hero{padding-top:clamp(28px,4vw,56px)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero p.lead{font-size:19px;margin:22px 0 30px;max-width:33em;color:#e6ebff}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-/* agent replay */
-.run{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:center}
-.phone{background:#0b1130;border-radius:32px;padding:9px;box-shadow:12px 14px 0 #00000030}
-.phone svg{display:block;width:100%;height:auto;border-radius:24px;background:#fff}
-.steps button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:9px 14px;border-radius:8px;font-size:15px;line-height:1.4;color:#dfe6ff}
-.steps button:hover{background:#ffffff1c}
-.steps button:focus-visible{outline:3px solid var(--sun)}
-.steps button[aria-current=true]{background:#fff;color:var(--night)}
-.steps b{display:block;font-weight:600}.steps span{display:none}.steps [aria-current=true] span{display:block;color:#4a5178}
-.cap{grid-column:1/-1;font-size:14px;color:#d5ddff;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-.cap button{font:600 14px "Schibsted Grotesk",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid #ffffff80;background:none;color:#fff;cursor:pointer}
-.cap button:hover{border-color:#fff}
-/* services */
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-top:28px}
-.svc li{padding:24px 0;border-top:2px solid var(--rule)}.svc p{margin-top:8px;color:var(--soft)}
+.top{background:var(--deep);color:#fff;overflow:hidden}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(5vw,18px)}
+header .in{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
+header a{text-decoration:none}header b{font:600 21px "Funnel Display",sans-serif}
+nav{display:flex;align-items:center;gap:clamp(16px,2.6vw,34px)}nav a:not(.btn):hover{text-decoration:underline}nav .btn{min-height:44px;padding:0 20px}
+.hero{padding-block:clamp(28px,4vw,56px) 0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(32px,4vw,64px)}
+.say{padding-bottom:clamp(40px,6vw,88px);align-self:center}
+.say p{font-size:clamp(18px,1.6vw,21px);color:var(--on);max-width:31em;margin:26px 0 34px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}.cta a:not(.btn){font-weight:600}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);align-items:end;background:var(--lime);border-radius:36px 36px 0 0;padding:36px 28px 0 36px;color:var(--ink);overflow:hidden}
+.phone{background:var(--deeper);border-radius:40px 40px 0 0;padding:11px 11px 0;height:470px;overflow:hidden}
+.phone svg{display:block;width:100%;height:auto;border-radius:30px 30px 0 0;background:#fff}
+.note{align-self:center;padding:0 0 36px 24px}.note small{font-size:14.5px;color:#3d5a3a;display:block}
+.note h3{margin:10px 0 8px}.note p{font-size:16px;min-height:7.8em}
+.dots{display:flex;margin:12px 0 14px -6px}.dots button{border:0;background:none;padding:18px 6px;flex:1}.dots i{display:block;height:6px;border-radius:9px;background:#0b262133}.dots [aria-current=true] i{background:var(--ink)}
+.pill{border:2px solid var(--ink);background:none;border-radius:99px;min-height:44px;padding:0 18px;font-weight:600;font-size:15px}.pill:hover{background:var(--ink);color:#fff}
+/* results */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(20px,3vw,48px)}
+.fig{font-size:clamp(40px,4.8vw,66px);line-height:1;font-weight:600;color:#0d6b57;white-space:nowrap}
+.nums dd{margin-top:12px;color:var(--soft);max-width:17em}
+.nums div{display:flex;flex-direction:column}
 /* work */
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(32px,4vw,52px) 0;border-top:2px solid var(--rule)}
-.case:first-of-type{margin-top:32px}.case h3{font-size:clamp(23px,2.4vw,28px);letter-spacing:-.01em}.case p{margin-top:12px}
-.tags{margin-top:16px!important;font-size:15px;color:var(--soft)}
-.flow{display:grid;gap:8px}.flow li{position:relative;background:var(--bg);border-radius:8px;padding:13px 18px;font-weight:600;line-height:1.35}
-.flow li small{display:block;font-size:14.5px;font-weight:400;color:var(--soft)}
-.flow li.hot{background:var(--field);color:#fff}.flow li.hot small{color:#dbe3ff}
-.flow li.end{background:var(--sun);color:var(--night)}.flow li.end small{color:#3d3a1a}
-.bars{display:grid;gap:20px}.bars dt{font-weight:600;display:flex;justify-content:space-between;gap:12px;margin-bottom:6px}
-.bars dd{height:40px;border-radius:6px;background:var(--field)}.bars dd.now{background:var(--sun)}
-.big{font-size:clamp(72px,11vw,136px);line-height:.95;font-weight:800;letter-spacing:-.05em;color:var(--link)}
-.big+p{margin-top:8px;font-size:18px;color:var(--soft);max-width:26em}
-.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:28px}
-.more p{margin-top:8px;color:var(--soft)}
-/* experience */
-.jobs{display:grid;gap:36px;margin-top:32px}
-.jobs li.j{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px;border-top:2px solid var(--rule);padding-top:22px}
-.jobs p{margin-top:8px;max-width:44em}
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,44px);margin-top:56px}
-.skills dt{font-weight:800;margin-bottom:6px}.skills dd{color:var(--soft);font-size:16px}
+.lead{font-size:19px;color:var(--soft);max-width:40em;margin-top:16px}
+.triage{margin-top:44px;background:var(--deep);color:#fff;border-radius:32px;padding:clamp(22px,3.6vw,48px)}
+.triage .hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 48px;align-items:end}.triage .hd p{color:var(--on)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 18px}
+.tabs button{border:0;border-radius:99px;min-height:46px;padding:0 20px;background:#ffffff1a;font-weight:600}.tabs button:hover{background:#ffffff30}.tabs [aria-selected=true]{background:var(--lime)!important;color:var(--ink)}
+.duo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
+.log,.ans{border-radius:20px;padding:24px}.log{background:var(--deeper);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.log li{padding:7px 12px;border-radius:7px;color:#a9c8bc;overflow-wrap:anywhere}.log .hit{background:var(--coral);color:#2a0d05;font-weight:600}
+.ans{background:#fff;color:var(--ink);display:flex;flex-direction:column;gap:14px}.ans dt{font-size:14.5px;color:var(--soft)}.ans dd{font-weight:500}.ans dd.c{font:600 23px/1.2 "Funnel Display",sans-serif;letter-spacing:-.01em}
+.fine{font-size:14.5px;color:var(--on);margin-top:16px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.trio article{border-radius:32px;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;gap:14px}
+.trio p{font-size:16.5px}.pic{min-height:210px;display:flex;flex-direction:column;justify-content:center;gap:12px;margin-bottom:8px}
+.a{background:var(--lime)}.b{background:var(--coral);color:#2a0d05}.c3{background:var(--mist)}
+.doc{background:#fff;border-radius:12px;padding:11px 16px;font-weight:600;font-size:16px}.doc:nth-child(2){margin-left:9%}.doc:nth-child(3){margin-left:18%}.doc:nth-child(4){margin-left:27%;background:var(--ink);color:#fff}
+.load{display:flex;gap:5px;align-items:end;height:128px}.load i{flex:1;border-radius:6px;background:#2a0d05}.key{display:flex;justify-content:space-between;font-weight:600;font-size:15px}
+.use{font-weight:600;font-size:15.5px;display:flex;justify-content:space-between;gap:10px}.use+div{display:flex;height:38px;border-radius:10px;overflow:hidden;background:#0d6b57}.use+div i{background:repeating-linear-gradient(135deg,#bccfbf 0 6px,#dbe7da 6px 12px)}
+/* services + projects */
+.svc{background:var(--mist)}.svc .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:32px clamp(32px,6vw,96px)}
+.svc li{padding:24px 0;border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:8px 28px}.svc li p{color:var(--soft)}
+.tool{background:var(--lime);border-radius:32px;padding:clamp(22px,3.6vw,48px);margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,3vw,44px)}
+.tool h3{font-size:clamp(26px,2.8vw,36px)}.tool p{margin-top:10px}.tool label{display:block;font-weight:600;margin:22px 0 8px}
+textarea{width:100%;display:block;resize:vertical;border:2px solid var(--ink);border-radius:16px;padding:14px;background:#fff;color:var(--ink);font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;margin-bottom:16px}
+.dark{background:var(--ink);color:#fff;border:0}.dark:hover{background:#0d6b57}.try{font-size:16px}.try button{border:0;background:none;padding:12px 6px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.out{background:#fff;border-radius:20px;padding:clamp(18px,2.4vw,30px)}.out small{display:block;font-size:14.5px;color:var(--soft);margin-top:18px}.out small:first-child{margin-top:0}.out .c{font:600 clamp(23px,2.2vw,29px)/1.15 "Funnel Display",sans-serif;letter-spacing:-.02em;margin-top:4px}
+.out ol{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;margin-top:8px}.out li{display:grid;grid-template-columns:2.6em minmax(0,1fr);padding:5px 8px;border-radius:6px;overflow-wrap:anywhere;color:var(--soft)}.out .hit{background:var(--coral);color:#2a0d05;font-weight:600}
+.how{grid-column:1/-1;font-size:15px;margin:0!important}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:36px}.proj p{margin-top:10px;color:var(--soft)}
+.jobs{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.jobs li{border-top:2px solid var(--ink);padding-top:18px}.jobs small{font-size:15px;color:var(--soft);display:block;margin-bottom:8px}.jobs p{margin-top:8px;color:var(--soft)}
+.tools{margin-top:56px;font:500 clamp(19px,2vw,25px)/1.5 "Funnel Display",sans-serif;letter-spacing:-.01em;color:#0d6b57}
 /* contact */
-.contact .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
-.contact p{margin:16px 0 28px;font-size:19px;color:#e6ebff;max-width:32em}
-.contact li{border-top:1px solid #ffffff50;padding:13px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.contact li a{color:#fff;overflow-wrap:anywhere}
-footer{background:var(--field);color:#d5ddff;padding:0 max(5vw,18px) 28px;font-size:14px}
-@media(max-width:900px){.hero .in,.case,.contact .in{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.more{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){nav a:not(.btn){display:none}.svc{grid-template-columns:minmax(0,1fr)}.run{grid-template-columns:minmax(0,1fr)}.phone{width:200px;margin:auto}.jobs li.j{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:380px){.skills{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.end{background:var(--deep);color:#fff}.end .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end}
+.end h2{font-size:clamp(40px,6vw,76px);line-height:1}.end p{color:var(--on);font-size:19px;margin:22px 0 32px;max-width:30em}
+.end li{border-top:1px solid #ffffff40;padding:15px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}.end li a{overflow-wrap:anywhere}
+footer{background:var(--deep);color:var(--on);padding:0 max(5vw,18px) 32px;font-size:15px}
+@media(max-width:1000px){.hero .in,.svc .in,.end .in,.triage .hd,.duo,.tool{grid-template-columns:minmax(0,1fr)}.say{padding-bottom:0}.trio{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.proj,.jobs{grid-template-columns:minmax(0,1fr)}.svc li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a:not(.btn){display:none}.stage{grid-template-columns:minmax(0,1fr);padding:26px 24px 0}.note{order:-1;padding:0 0 22px}.note p{min-height:4.8em}.phone{width:min(250px,100%);margin:auto;height:350px}.triage,.trio article{border-radius:24px}.log,.ans{padding:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
-<body>
+<body id="top">
 <header><div class="in"><a href="#top"><b>Abdul Rehman</b></a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="btn" href="#contact">Contact</a></nav></div></header>
-
-<main id="top">
-<section class="band blue hero"><div class="in">
-  <div>
-    <h1>I build AI agents and the infrastructure they run on</h1>
-    <p class="lead">Agents that investigate failures, test apps and take repetitive work off engineering teams, plus the pipelines, cloud setup and testing that keep them reliable.</p>
-    <div class="cta"><a class="btn" href="mailto:bawanyabdulrehman@gmail.com?subject=Project%20enquiry">Email me about a project</a><a class="btn line" href="#work">See the work</a></div>
-  </div>
-  <div class="run">
-    <div class="phone"><svg id="screen" viewBox="0 0 200 390" role="img" aria-label="The app screen the agent sees at the selected step"></svg></div>
-    <ol class="steps" id="steps"></ol>
-    <div class="cap"><button id="play" type="button">Replay the run</button><span>A real run of my visual testing agent, shortened and redrawn. It took 11 steps and 98 seconds.</span></div>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#services">Services</a><a class="btn" href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="top band hero"><div class="in">
+  <div class="say"><h1>AI agents that take work off your team</h1>
+    <p>I build agents that test apps, investigate failures and handle repetitive engineering work, along with the pipelines and cloud setup that keep them reliable.</p>
+    <div class="cta"><a class="btn" href="mailto:bawanyabdulrehman@gmail.com?subject=Project%20enquiry">Email me about a project</a><a href="#work">See my work</a></div></div>
+  <div class="stage">
+    <div class="phone"><svg id="screen" viewBox="0 0 200 390" role="img" aria-label="The app screen the agent sees at this step"></svg></div>
+    <div class="note"><small>My agent testing a shopping app</small><h3 id="st"></h3><p id="sd"></p><div class="dots" id="dots"></div><button class="pill" id="play" type="button">Replay</button><small style="margin-top:14px">A real run, shortened and redrawn. It took 98 seconds.</small></div>
   </div>
 </div></section>
 
-<section class="band" id="services"><div class="in">
-  <h2>What I can build for you</h2>
-  <ul class="svc">
-    <li><h3>AI agents and LLM workflows</h3><p>Agents that use your tools and data to finish a task, with structured output, clear limits on what they can touch, and tests that show whether they get it right.</p></li>
-    <li><h3>CI/CD and cloud automation</h3><p>GitHub Actions and Jenkins pipelines, AWS with Terraform, and Docker. I also find the builds and jobs you pay for and don't need.</p></li>
-    <li><h3>Integrations and internal tools</h3><p>Python and TypeScript services that connect Slack, Jira, GitHub, Google Workspace and your own APIs, including through MCP.</p></li>
-    <li><h3>Load, reliability and test automation</h3><p>Load and chaos tests that show where a system breaks, and automated web, mobile and API tests that catch problems before release.</p></li>
-  </ul>
-</div></section>
+<section class="band" style="padding-block:clamp(44px,5vw,72px)"><dl class="in nums">
+  <div><dt class="fig">10x</dt><dd>normal traffic reached in production load tests</dd></div>
+  <div><dt class="fig">5 min</dt><dd>for a mobile build that took 24, in a design I built and tested</dd></div>
+  <div><dt class="fig">½ day</dt><dd>for regression testing that used to take 2–3 days</dd></div>
+  <div><dt class="fig">35+</dt><dd>codebases contributed to, across backend, mobile and infrastructure</dd></div>
+</dl></section>
 
-<section class="band pale" id="work"><div class="in">
+<section class="band" id="work" style="padding-top:0"><div class="in">
   <h2>Selected work</h2>
-  <article class="case">
-    <div><h3>An agent that explains why tests failed</h3>
-      <p>When a mobile test run ends, someone usually has to dig through logs to find out why. This pipeline does that first pass after every staging run on Android and iOS.</p>
-      <p>A single LLM call handles the clear failures. An agent with read-only access investigates only the unclear ones, which keeps it fast and affordable.</p>
-      <p class="tags">Python, LLM agent, GitHub Actions, Dynatrace, Slack</p></div>
-    <ol class="flow">
-      <li>Test run ends<small>Results, logs and video are collected</small></li>
-      <li>Known problems are matched<small>Rules reviewed by people take priority over the AI</small></li>
-      <li class="hot">LLM explains each new failure<small>It returns a cause and the evidence for it</small></li>
-      <li class="hot">Agent investigates what is still unclear<small>Across logs, traces and feature flags</small></li>
-      <li class="end">The team gets the likely cause<small>On the pull request and in Slack</small></li>
-    </ol>
-  </article>
-  <article class="case">
-    <div><h3>A macOS build cut from 24 minutes to about 5</h3>
-      <p>A second version of an iOS app was compiled from scratch in its own job. I designed and tested a pipeline that reuses the parts the main build has already compiled.</p>
-      <p>I also stopped staging builds that no test ever used, which were about two-thirds of those builds on iOS and 40% on Android.</p>
-      <p class="tags">GitHub Actions, Xcode builds, Bash, reusable workflows</p></div>
-    <dl class="bars"><div><dt><span>Separate build job</span><span>24 min</span></dt><dd style="width:100%"></dd></div><div><dt><span>Reusing compiled code</span><span>about 5 min</span></dt><dd class="now" style="width:21%"></dd></div></dl>
-  </article>
-  <article class="case">
-    <div><h3>Load and chaos testing on live systems</h3>
-      <p>I planned and ran production load and DDoS tests in off-peak windows, with agreed stop signals and a written report after each run.</p>
-      <p>I also ran chaos game days that added latency, packet loss and outages to check that ordering kept working when a dependency failed.</p>
-      <p class="tags">k6, JMeter, Dynatrace, Grafana</p></div>
-    <div><p class="big">10x</p><p>baseline traffic, the highest level reached in a production run</p></div>
-  </article>
-  <article class="case">
-    <div><h3>From product spec to running tests</h3>
-      <p>A chain of agents reads product and design documents, plans what to test, decides which kind of test fits each case, and writes tests that run.</p>
-      <p>Related agents review pull requests against the original requirements.</p>
-      <p class="tags">Claude Code, MCP, Jira, Figma, k6, Tavern, Maestro</p></div>
-    <ol class="flow">
-      <li>Product and design documents</li><li class="hot">Test plan</li><li class="hot">Test cases, each matched to the right kind of test</li><li class="end">API, load and mobile tests that run</li>
-    </ol>
-  </article>
+  <div class="triage">
+    <div class="hd"><h3>An agent that explains why tests failed</h3><p>It runs after every staging test run on Android and iOS, reads the evidence, and posts the likely cause to the pull request and Slack. Pick a failure to see how it works.</p></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Example failures"></div>
+    <div class="duo" id="panel" role="tabpanel" aria-live="polite"><ol class="log" id="log"></ol><dl class="ans" id="ans"></dl></div>
+    <p class="fine">These examples are made up to show the process. The real system works on private data.</p>
+  </div>
+  <div class="trio">
+    <article class="a"><div class="pic"><div class="doc">Product document</div><div class="doc">Test plan</div><div class="doc">Test cases</div><div class="doc">Running tests</div></div>
+      <h3>From product spec to running tests</h3><p>A chain of agents reads the spec, plans what to test, and writes the API, load and mobile tests.</p></article>
+    <article class="b"><div class="pic"><div class="load" id="load" role="img" aria-label="Test traffic rising to ten times normal"></div><div class="key"><span>Normal</span><span>10x</span></div></div>
+      <h3>Finding the limit before customers do</h3><p>Load, DDoS and chaos tests on live systems, with agreed stop signals and a written report after each run.</p></article>
+    <article class="c3"><div class="pic"><div class="use"><span>iOS test builds</span><span>two-thirds unused</span></div><div><i style="width:67%"></i></div><div class="use"><span>Android test builds</span><span>about 40% unused</span></div><div><i style="width:42%"></i></div></div>
+      <h3>Build costs nobody had noticed</h3><p>I found staging builds that no test ever used and stopped them, so the team no longer pays for them.</p></article>
+  </div>
 </div></section>
 
-<section class="band"><div class="in">
+<section class="band" id="projects" style="padding-top:0"><div class="in">
   <h2>Projects</h2>
-  <ul class="more">
-    <li><h3>CI/CD failure analyzer</h3><p>Turns raw pipeline logs into a structured diagnosis and flags the failures another agent could fix by itself. Built with LangChain, GPT-4o-mini and Pydantic.</p></li>
-    <li><h3>Wedding planning platform</h3><p>Co-built a full-stack vendor marketplace with user roles, listings and availability. Built with React, NestJS, PostgreSQL and Docker.</p></li>
-    <li><h3><a href="https://github.com/bawanyabdulrehman/Vector-Space-Model-for-IR">Document search engine</a></h3><p>Ranks research papers against a query using TF-IDF vectors and cosine similarity. Built in Python.</p></li>
+  <div class="tool">
+    <div><h3>Build log checker</h3><p>Paste a failed build log and get the likely cause, the lines that show it, and what to try. It works right here and nothing you paste leaves this page.</p>
+      <label for="raw">Your build log</label><textarea id="raw" spellcheck="false" rows="9"></textarea>
+      <div class="cta"><button class="btn dark" id="check" type="button">Check the log</button><span class="try" id="try">Or try: </span></div></div>
+    <div class="out" id="out" aria-live="polite"></div>
+    <p class="how">Uses 14 written rules, no AI, and hides common kinds of passwords and tokens. <a href="https://github.com/bawanyabdulrehman/portfolio/blob/main/build-log-checker.js">Read the code</a></p>
+  </div>
+  <ul class="proj">
+    <li><h3>AI failure analyzer</h3><p>The step up from fixed rules. An LLM turns a raw pipeline log into a structured diagnosis and flags the failures another agent could fix by itself.</p><p><b>LangChain, GPT-4o-mini, Pydantic</b></p></li>
+    <li><h3>Wedding vendor marketplace</h3><p>A full-stack platform where vendors list services and couples check availability, with separate user roles. Co-built with a teammate.</p><p><b>React, NestJS, PostgreSQL, Docker</b></p></li>
   </ul>
 </div></section>
 
-<section class="band pale" id="experience"><div class="in">
+<section class="band svc" id="services"><div class="in">
+  <h2>What I can build for you</h2>
+  <ul>
+    <li><h3>AI agents</h3><p>Agents that use your tools and data to finish a task, with clear limits on what they can touch.</p></li>
+    <li><h3>CI/CD and cloud</h3><p>Faster, cheaper pipelines, and AWS infrastructure set up with Terraform and Docker.</p></li>
+    <li><h3>Integrations</h3><p>Python and TypeScript services that connect Slack, Jira, GitHub, Google Workspace and your own APIs.</p></li>
+    <li><h3>Testing</h3><p>Automated web, mobile and API tests, plus load tests that show where your system breaks.</p></li>
+  </ul>
+</div></section>
+
+<section class="band" id="about"><div class="in">
   <h2>Experience</h2>
   <ul class="jobs">
-    <li class="j"><span class="soft">Oct 2025 to present</span><div><h3>Careem</h3><p class="soft">AI agents, CI/CD and test infrastructure</p><p>I build AI agents and shared pipelines used by mobile and backend teams, run load and chaos tests, and contribute fixes across Go, Android and iOS code.</p></div></li>
-    <li class="j"><span class="soft">Jun 2024 to Oct 2025</span><div><h3>Co-Ventech</h3><p class="soft">Test Automation Engineer</p><p>I set up AWS infrastructure with Terraform, built CI/CD pipelines, and wrote automation frameworks for multiple projects that cut regression testing from 2–3 days to about half a day.</p></div></li>
-    <li class="j"><span class="soft">2021 to 2025</span><div><h3>FAST National University</h3><p class="soft">B.S. Computer Science</p></div></li>
+    <li><small>Oct 2025 to present</small><h3>Careem</h3><p>AI agents, CI/CD and test infrastructure for mobile and backend teams.</p></li>
+    <li><small>Jun 2024 to Oct 2025</small><h3>Co-Ventech</h3><p>Test Automation Engineer. AWS with Terraform, CI/CD pipelines and test frameworks for several projects.</p></li>
+    <li><small>2021 to 2025</small><h3>FAST National University</h3><p>B.S. Computer Science</p></li>
   </ul>
-  <dl class="skills">
-    <div><dt>AI and agents</dt><dd>LLM agents, MCP, RAG, LangChain, Pydantic, Claude Code, LLM evaluation</dd></div>
-    <div><dt>Cloud and DevOps</dt><dd>AWS, Terraform, Docker, GitHub Actions, Jenkins, Dynatrace, Grafana, Prometheus</dd></div>
-    <div><dt>Languages and backend</dt><dd>Python, TypeScript, JavaScript, Java, SQL, Bash, REST APIs, NestJS, PostgreSQL</dd></div>
-    <div><dt>Testing</dt><dd>k6, JMeter, Playwright, Selenium, Appium, Maestro, Tavern, Rest-Assured</dd></div>
-  </dl>
+  <p class="tools">Python, TypeScript, Java, SQL, LLM agents, MCP, RAG, LangChain, AWS, Terraform, Docker, GitHub Actions, Jenkins, Grafana, Dynatrace, NestJS, PostgreSQL, k6, Playwright, Appium</p>
 </div></section>
 
-<section class="band blue contact" id="contact"><div class="in">
-  <div><h2>Tell me what you want to automate</h2><p>I'm open to freelance projects. Send a few lines about the problem and what you use today, and I'll reply with how I'd approach it.</p><a class="btn" href="mailto:bawanyabdulrehman@gmail.com?subject=Project%20enquiry">Email me about a project</a></div>
+<section class="band end" id="contact"><div class="in">
+  <div><h2>What should we automate first?</h2><p>I'm open to freelance projects. Tell me about the problem and what you use today, and I'll reply with how I'd approach it.</p><a class="btn" href="mailto:bawanyabdulrehman@gmail.com?subject=Project%20enquiry">Email me about a project</a></div>
   <ul>
     <li><span>Email</span><a href="mailto:bawanyabdulrehman@gmail.com">bawanyabdulrehman@gmail.com</a></li>
     <li><span>Phone</span><a href="tel:+923113860984">+92 311 3860984</a></li>
@@ -192,8 +177,8 @@ footer{background:var(--field);color:#d5ddff;padding:0 max(5vw,18px) 28px;font-s
   </ul>
 </div></section>
 </main>
-<footer><div class="in">Abdul Rehman, Karachi, Pakistan. Available for remote work.</div></footer>
-
+<footer><div class="in">Karachi, Pakistan. Available for remote work.</div></footer>
+<script src="build-log-checker.js"></script>
 <script>{
 const steps=[
  {t:'Open search',d:'It sees a search icon at the top of the page and taps it.',q:'',v:'home',tap:[172,44]},
@@ -202,26 +187,81 @@ const steps=[
  {t:'Type “bottle water”',d:'Nobody scripted this step. The agent chose the new term.',q:'bottle water',v:'list',tap:[90,44]},
  {t:'Open the first product and add it',d:'It reads the product sheet and taps the Add button.',q:'bottle water',v:'sheet',tap:[100,345]},
  {t:'Check the cart',d:'The item count and total both went up by the right amount, so it passes the test.',q:'bottle water',v:'done',tap:null}];
-const bottle=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="9" y="0" width="14" height="8" rx="2" fill="#11173a"/><path d="M8 8h16l4 10v44a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V18z" fill="#8fb4ff"/><path d="M4 32h24v30a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#1b3fd1"/><path d="M8 20v38" stroke="#fff" stroke-width="2.5" opacity=".6"/></g>`;
-const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" font-family="Schibsted Grotesk,sans-serif" fill="#11173a" font-size="12" ${o}>${t}</text>`;
-const tile=(x,y,on)=>`<rect x="${x}" y="${y}" width="84" height="112" rx="9" fill="#e8edff"/>${bottle(x+26,y+14)}<circle cx="${x+68}" cy="${y+96}" r="10" fill="${on?'#ffd23f':'#fff'}"/>${T(x+68,y+100.5,on?'1':'+','text-anchor="middle" font-weight="800"')}`;
+
+const bottle=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="9" y="0" width="14" height="8" rx="2" fill="#0b2621"/><path d="M8 8h16l4 10v44a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V18z" fill="#8ccdb9"/><path d="M4 32h24v30a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#0d6b57"/><path d="M8 20v38" stroke="#fff" stroke-width="2.5" opacity=".6"/></g>`;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" font-family="Funnel Sans,sans-serif" fill="#0b2621" font-size="12" ${o}>${t}</text>`;
+const tile=(x,y,on)=>`<rect x="${x}" y="${y}" width="84" height="112" rx="9" fill="#e7f1e6"/>${bottle(x+26,y+14)}<circle cx="${x+68}" cy="${y+96}" r="10" fill="${on?'#ff7a5c':'#fff'}"/>${T(x+68,y+100.5,on?'1':'+','text-anchor="middle" font-weight="800"')}`;
 const views={
- home:()=>T(14,88,'Popular today','font-weight="800" font-size="14"')+[[12,102],[104,102],[12,224],[104,224]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="84" height="112" rx="9" fill="#e8edff"/><${i%2?'circle':'rect'} ${i%2?`cx="${x+42}" cy="${y+44}" r="24"`:`x="${x+20}" y="${y+22}" width="44" height="46" rx="7"`} fill="${['#ffd23f','#8fb4ff','#1b3fd1','#ffd23f'][i]}"/><rect x="${x+12}" y="${y+86}" width="46" height="7" rx="3" fill="#b9c6f3"/>`).join(''),
- blank:()=>`<rect y="272" width="200" height="118" fill="#d9e0f8"/>`+[0,1,2].map(r=>Array.from({length:9-r},(_,i)=>`<rect x="${10+r*10+i*20.2}" y="${284+r*30}" width="17" height="24" rx="4" fill="#fff"/>`).join('')).join(''),
- empty:()=>`<path d="M72 150h56l7 66H65z" fill="#e8edff"/><path d="M86 150c0-24 28-24 28 0" stroke="#1b3fd1" stroke-width="4" fill="none"/>`+T(100,246,'Nothing found','text-anchor="middle" font-weight="800" font-size="15"')+T(100,266,'Try another search','text-anchor="middle" fill-opacity=".7"'),
+ home:()=>T(14,88,'Popular today','font-weight="800" font-size="14"')+[[12,102],[104,102],[12,224],[104,224]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="84" height="112" rx="9" fill="#e7f1e6"/><${i%2?'circle':'rect'} ${i%2?`cx="${x+42}" cy="${y+44}" r="24"`:`x="${x+20}" y="${y+22}" width="44" height="46" rx="7"`} fill="${['#ff7a5c','#8ccdb9','#0d6b57','#ff7a5c'][i]}"/><rect x="${x+12}" y="${y+86}" width="46" height="7" rx="3" fill="#bad5c5"/>`).join(''),
+ blank:()=>`<rect y="272" width="200" height="118" fill="#dbe8dc"/>`+[0,1,2].map(r=>Array.from({length:9-r},(_,i)=>`<rect x="${10+r*10+i*20.2}" y="${284+r*30}" width="17" height="24" rx="4" fill="#fff"/>`).join('')).join(''),
+ empty:()=>`<path d="M72 150h56l7 66H65z" fill="#e7f1e6"/><path d="M86 150c0-24 28-24 28 0" stroke="#0d6b57" stroke-width="4" fill="none"/>`+T(100,246,'Nothing found','text-anchor="middle" font-weight="800" font-size="15"')+T(100,266,'Try another search','text-anchor="middle" fill-opacity=".7"'),
  list:()=>tile(12,84)+tile(104,84)+tile(12,206)+tile(104,206),
- sheet:()=>views.list()+`<rect width="200" height="390" fill="#0b1130" opacity=".5"/><path d="M0 170a18 18 0 0 1 18-18h164a18 18 0 0 1 18 18v220H0z" fill="#fff"/>`+bottle(76,170,1.5)+T(16,302,'Water bottle, 700 ml','font-weight="800" font-size="14"')+`<rect x="16" y="326" width="168" height="38" rx="9" fill="#1b3fd1"/>`+T(100,350,'Add to cart','text-anchor="middle" font-weight="600" fill="#fff" style="fill:#fff" font-size="14"'),
- done:()=>tile(12,84,1)+tile(104,84)+tile(12,206)+tile(104,206)+`<rect x="12" y="336" width="176" height="40" rx="10" fill="#ffd23f"/>`+T(100,361,'Cart: 1 item added','text-anchor="middle" font-weight="800" font-size="14"')};
-const $=id=>document.getElementById(id),scr=$('screen'),list=$('steps');let timer;
-list.innerHTML=steps.map((s,i)=>`<li><button type="button" data-i="${i}"><b>${s.t}</b><span>${s.d}</span></button></li>`).join('');
-const bar=q=>`<rect x="12" y="28" width="176" height="32" rx="9" fill="#fff" stroke="#11173a" stroke-width="2"/>`+T(24,49,q||'Search','font-size="13"'+(q?' font-weight="600"':' fill-opacity=".6"'))+(q?`<path d="m168 40 8 8m0-8-8 8" stroke="#11173a" stroke-width="2"/>`:`<circle cx="171" cy="43" r="5" fill="none" stroke="#11173a" stroke-width="2"/><path d="m175 47 4 4" stroke="#11173a" stroke-width="2"/>`);
-function show(i){const s=steps[i];const top=s.v==='sheet';
- scr.innerHTML=(top?bar(s.q):'')+views[s.v]()+(top?'':bar(s.q))+(s.tap?`<circle cx="${s.tap[0]}" cy="${s.tap[1]}" r="17" fill="#ffd23f" opacity=".45"/><circle cx="${s.tap[0]}" cy="${s.tap[1]}" r="17" fill="none" stroke="#c98a00" stroke-width="2.5"/>`:'');
- list.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i));}
-function stop(){clearInterval(timer);timer=0;$('play').textContent='Replay the run'}
-list.addEventListener('click',e=>{const b=e.target.closest('button');if(b){stop();show(+b.dataset.i)}});
-$('play').addEventListener('click',()=>{if(timer)return stop();let i=0;show(0);$('play').textContent='Stop';timer=setInterval(()=>{i++;show(i);if(i===steps.length-1)stop()},2200)});
-show(2);
+ sheet:()=>views.list()+`<rect width="200" height="390" fill="#06201b" opacity=".5"/><path d="M0 170a18 18 0 0 1 18-18h164a18 18 0 0 1 18 18v220H0z" fill="#fff"/>`+bottle(76,170,1.5)+T(16,302,'Water bottle, 700 ml','font-weight="800" font-size="14"')+`<rect x="16" y="326" width="168" height="38" rx="9" fill="#0d6b57"/>`+T(100,350,'Add to cart','text-anchor="middle" font-weight="600" fill="#fff" style="fill:#fff" font-size="14"'),
+ done:()=>tile(12,84,1)+tile(104,84)+tile(12,206)+tile(104,206)+`<rect x="12" y="336" width="176" height="40" rx="10" fill="#ff7a5c"/>`+T(100,361,'Cart: 1 item added','text-anchor="middle" font-weight="800" font-size="14"')};
+
+const $=id=>document.getElementById(id),scr=$('screen');let timer=0;
+const bar=q=>`<rect x="12" y="28" width="176" height="32" rx="9" fill="#fff" stroke="#0b2621" stroke-width="2"/>`+T(24,49,q||'Search','font-size="13"'+(q?' font-weight="600"':' fill-opacity=".6"'))+(q?`<path d="m168 40 8 8m0-8-8 8" stroke="#0b2621" stroke-width="2"/>`:`<circle cx="171" cy="43" r="5" fill="none" stroke="#0b2621" stroke-width="2"/><path d="m175 47 4 4" stroke="#0b2621" stroke-width="2"/>`);
+
+$('dots').innerHTML=steps.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Step ${i+1}: ${s.t}"><i></i></button>`).join('');
+function show(i){const s=steps[i],top=s.v==='sheet';
+ scr.innerHTML=(top?bar(s.q):'')+views[s.v]()+(top?'':bar(s.q))+(s.tap?`<circle cx="${s.tap[0]}" cy="${s.tap[1]}" r="17" fill="#ff7a5c" opacity=".4"/><circle cx="${s.tap[0]}" cy="${s.tap[1]}" r="17" fill="none" stroke="#d1452a" stroke-width="2.5"/>`:'');
+ $('st').textContent=s.t;$('sd').textContent=s.d;
+ $('dots').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i));}
+function stop(){clearInterval(timer);timer=0;$('play').textContent='Replay'}
+function play(){let i=0;show(0);$('play').textContent='Stop';timer=setInterval(()=>{show(++i);if(i===steps.length-1)stop()},2800)}
+$('dots').addEventListener('click',e=>{const b=e.target.closest('button');if(b){stop();show(+b.dataset.i)}});
+$('play').addEventListener('click',()=>timer?stop():play());
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)show(2);else play();
+
+const cases=[
+ {n:'Checkout button missing',log:['open cart','cart shows 2 items, total 48.00','look for button "Checkout"','!button "Checkout" not found after 15 s','visible buttons: "Continue to payment", "Add more"'],hit:[3,4],
+  c:'The button was renamed, so the test is out of date',e:'The screen shows "Continue to payment" where the test expects "Checkout".',h:'Explained by a single LLM call',f:'Update the button name in the test.'},
+ {n:'Order history empty',log:['open profile','tap "My orders"','GET /orders returned 200 with 3 orders','!expected 3 orders on screen, found 0','screen shows "Nothing here yet"'],hit:[2,3],
+  c:'A feature flag is hiding the new order list',e:'The server returned 3 orders, but the flag for the new list is off in staging.',h:'Agent checked logs, then feature flags',f:'Turn the flag on in staging, or test the old list.'},
+ {n:'Sign-in failed',log:['enter phone number','enter one-time code','POST /session returned 503','retry 1 of 2: 503','!home screen not shown after 30 s'],hit:[2,3],
+  c:'The sign-in service was restarting during the test',e:'Traces show every request failing for 40 seconds during a deployment.',h:'Agent checked logs, then traces',f:'No app bug. Run the test again.'}];
+$('tabs').innerHTML=cases.map((c,i)=>`<button type="button" role="tab" id="tab${i}" aria-controls="panel" data-i="${i}">${c.n}</button>`).join('');
+function pick(i){const c=cases[i];
+ $('log').innerHTML=c.log.map((l,j)=>`<li${c.hit.includes(j)?' class="hit"':''}>${l.replace('!','FAILED: ')}</li>`).join('');
+ $('ans').innerHTML=`<div><dt>Likely cause</dt><dd class="c">${c.c}</dd></div><div><dt>Evidence</dt><dd>${c.e}</dd></div><div><dt>How it got there</dt><dd>${c.h}</dd></div><div><dt>Next step</dt><dd>${c.f}</dd></div>`;
+ $('tabs').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});pick(1);
+const logs={
+ 'Missing module':`> web@2.1.0 build
+> vite build
+
+vite v5.4.2 building for production...
+transforming...
+error during build:
+Error: Cannot find module './components/Header'
+    at resolveImport (src/App.tsx:4:20)
+npm ERR! Lifecycle script "build" failed
+Error: Process completed with exit code 1.`,
+ 'Service not ready':`Run pytest tests/integration
+collected 24 items
+tests/integration/test_orders.py E
+connecting to postgresql://app:hunter2@localhost:5432/orders
+psycopg2.OperationalError: connection to server at "localhost", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+1 error in 2.31s
+Error: Process completed with exit code 1.`,
+ 'Out of memory':`Step 7/9 : RUN npm run build
+Creating an optimized production build...
+<--- Last few GCs --->
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+Aborted (core dumped)
+The command '/bin/sh -c npm run build' returned a non-zero code: 134`};
+const add=(box,tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;box.append(n);return n};
+function check(){const o=$('out'),log=$('raw').value;o.replaceChildren();
+ if(!log.trim())return add(o,'p','Paste a log first, or try one of the examples.');
+ const r=checkLog(log);
+ if(!r){add(o,'small','Result');add(o,'p','No clear cause found','c');return add(o,'p','None of the rules match this log, so it won’t guess. Try pasting more lines from above the point where it failed.')}
+ add(o,'small','Likely cause');add(o,'p',r.cause,'c');add(o,'small','What shows it');
+ const l=add(o,'ol','');r.evidence.forEach(e=>{const li=add(l,'li','',e.match?'hit':'');add(li,'span',e.number);add(li,'span',e.text)});
+ add(o,'small','What to try');add(o,'p',r.fix).style.marginTop='4px';}
+Object.keys(logs).forEach(k=>{const b=add($('try'),'button',k);b.type='button';b.onclick=()=>{$('raw').value=logs[k];check()}});
+$('check').onclick=check;$('raw').value=logs['Service not ready'];check();
+$('load').innerHTML=Array.from({length:10},(_,i)=>`<i style="height:${(i+1)*10}%"></i>`).join('');
 }</script>
 </body>
 </html>
