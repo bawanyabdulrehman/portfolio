@@ -1,27 +1,7 @@
-# Abdul Rehman – Portfolio Website
+# Abdul Rehman – Portfolio
 
-This is my personal portfolio website showcasing my experience, projects, DevOps skills, and contact information.
+My portfolio: AI agents, CI/CD and cloud automation, and reliability testing.
 
-### 🚀 Tech Stack
-- HTML5
-- Tailwind CSS
-- GitHub Pages (for deployment)
+Live site: https://bawanyabdulrehman.github.io/portfolio
 
-### 📂 Sections Included
-- About Me
-- Experience
-- Projects (QA, DevOps, FYP)
-- Skills
-- Contact Info
-
-### 🌐 Live Site
-[https://bawanyabdulrehman.github.io/portfolio](https://bawanyabdulrehman.github.io/portfolio)
-
-### 📫 Contact Me
-- Email: bawanyabdulrehman@gmail.com
-- GitHub: [@bawanyabdulrehman](https://github.com/bawanyabdulrehman)
-- LinkedIn: [Abdul Rehman Bawany](https://linkedin.com/in/abdulrehmanbawany)
-
----
-
-This site is mobile-friendly and includes a dark mode toggle.
+One static `index.html` with no build step, hosted on GitHub Pages. It follows the visitor's light or dark setting.
